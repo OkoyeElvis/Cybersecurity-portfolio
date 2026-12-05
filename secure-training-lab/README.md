@@ -1,6 +1,6 @@
 # Secure Cybersecurity Training Lab
 
-Isolated lab built in VirtualBox/VMware with Kali Linux and Windows Server VMs on a host-only network.
+Isolated lab built in VMware with Kali Linux and Windows Server VMs on a host-only network.
 
 ## What I did
 - Designed the lab architecture and IP addressing table
@@ -9,6 +9,6 @@ Isolated lab built in VirtualBox/VMware with Kali Linux and Windows Server VMs o
 - Documented snapshot-based recovery to a known-good state
 
 ## Tools
-VirtualBox/VMware, Kali Linux, Windows Server, ipconfig, ip addr
+VMware, Kali Linux, Windows Server
 
 Full report with screenshots: [secure-training-lab-report.pdf](secure-training-lab-report.pdf)
