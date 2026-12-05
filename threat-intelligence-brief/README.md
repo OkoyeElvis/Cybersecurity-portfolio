@@ -1,9 +1,9 @@
 # Threat Intelligence Brief (OSINT)
 
-Two-page brief for a financial services organisation warned that a threat group may be targeting its sector. Built only from lawful public reporting.
+Two-page brief for a financial services organization warned that a threat group may be targeting its sector. The group i covered is Black Basta, a financially motivated ransomware operation. Built only from lawful public reporting.
 
 ## What I did
-- Selected [Black Basta Ransomware Group] using [CISA & MITRE ATT&CK]
+- Selected Black Basta Ransomware Group using [CISA & MITRE ATT&CK]
 - Summarised the actor, targets, objectives and tactics, separating confirmed reporting from my own assessment
 - Mapped 6 techniques to MITRE ATT&CK, with sources cited
 - Listed defensive indicators and behaviours with source, date, confidence and limitations
